@@ -8,7 +8,7 @@ Site pédagogique ING3, semestre 6 (2026–2027).
 - Syllabus A4 (`public/syllabus.html`)
 - Poster A3 (`public/poster.html`)
 - Planning A3 (`public/planning.html`)
-- Simulateur exploratoire (`public/simulateur.html`)
+- Suivi et évaluation des TP — NS3 (`public/ns3.html`)
 
 Les fichiers HTML/CSS/JS sont statiques ; aucun build n'est nécessaire.
 
@@ -31,8 +31,7 @@ Les push sur `main` déclenchent un déploiement après connexion dans Cloudflar
 
 Modifier les fichiers dans `public/`, tester, puis intégrer les changements dans `main`.
 Les branches de préparation peuvent servir aux relectures avant publication.
-Le simulateur et son option de plafonnement sont exploratoires et ne font pas
-partie des modalités officielles d'évaluation.
+NS3 repose sur sept jalons collectifs (60 %) et deux microvalidations individuelles (40 %).
 
 > Attention : le site publié est public. Vérifier les droits de diffusion des images et documents.
 
