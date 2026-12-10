@@ -1270,28 +1270,38 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
         </div>
         <div class="seance-grid">
           <div class="sb">
-            <div class="s-lbl">Séance 1</div>
-            <h4>Processus, threads &amp; cycle de vie</h4>
+            <div class="s-lbl">Séance 1 · 2 h</div>
+            <h4>Processus, appels système et mécanismes d'exécution</h4>
             <ul>
-              <li>Processus vs threads : définitions et différences</li>
-              <li>États : running, sleeping, zombie, stopped</li>
-              <li>Appels système : fork, exec, wait</li>
-              <li>Gestion des jobs : &amp;, bg, fg, jobs</li>
-              <li>Signaux : SIGKILL, SIGTERM, SIGSTOP, SIGHUP</li>
+              <li>Distinction entre programme, processus et thread</li>
+              <li>Identification et relations de parenté des processus</li>
+              <li>Cycle de vie et états des processus</li>
+              <li>Ressources associées à un processus</li>
+              <li>Principes et rôle des appels système</li>
+              <li>Appels système d'entrée-sortie : open, read, write, close</li>
+              <li>Création, exécution et terminaison des processus : fork, exec, wait</li>
+              <li>Observation des processus : ps, top, htop, pstree</li>
+              <li>Signaux et contrôle des processus</li>
+              <li>Gestion des jobs au premier plan et en arrière-plan</li>
+              <li>Descripteurs de fichiers, redirections et pipelines</li>
+              <li>Traçage et interprétation des appels système avec strace</li>
             </ul>
-            <div class="tp-box"><span class="tp-lbl">Activité</span>Observation de la création de processus parent/enfant, envoi de signaux et analyse de l'arbre de processus</div>
+            <div class="tp-box"><span class="tp-lbl">Activités</span>Activités guidées d'observation, de création et de contrôle des processus, d'analyse de leurs ressources et de traçage des appels système.</div>
           </div>
           <div class="sb s2">
-            <div class="s-lbl">Séance 2</div>
-            <h4>Observation &amp; introspection système</h4>
+            <div class="s-lbl">Séance 2 · 2 h</div>
+            <h4>Investigation et diagnostic des processus</h4>
             <ul>
-              <li>ps, top, htop : lecture des colonnes PID, PPID, NI</li>
-              <li>Introduction à strace : traçage des appels système</li>
-              <li>Analyse d'un programme réel avec strace</li>
-              <li>Interprétation et documentation des résultats</li>
-              <li>Lien entre appels système et descripteurs de fichiers (open, read, write, close)</li>
+              <li>Identification des processus et de leurs relations de parenté</li>
+              <li>Analyse des états et des ressources des processus</li>
+              <li>Contrôle des processus par les signaux et les jobs</li>
+              <li>Investigation des descripteurs de fichiers et des redirections</li>
+              <li>Analyse des mécanismes d'exécution avec strace</li>
+              <li>Diagnostic des comportements et des terminaisons anormales</li>
+              <li>Interprétation et justification des résultats</li>
             </ul>
-            <div class="tp-box"><span class="tp-lbl">TP</span>Analyse comportementale d'un binaire : identifier ses ressources, fichiers ouverts et interactions réseau via strace</div>
+            <div class="tp-box"><span class="tp-lbl">TP · 1 h 30</span>Incident d'exploitation : analyser le comportement d'un programme en exécution, identifier les causes d'un dysfonctionnement et établir un diagnostic système argumenté.</div>
+            <div class="tp-box"><span class="tp-lbl">Évaluation · 30 min</span>Tests et validation des acquis.</div>
           </div>
         </div>
       </div>
