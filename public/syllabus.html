@@ -1337,27 +1337,38 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
         </div>
         <div class="seance-grid">
           <div class="sb">
-            <div class="s-lbl">Séance 1</div>
-            <h4>Inodes, permissions &amp; utilisateurs</h4>
+            <div class="s-lbl">Séance 1 · 2 h</div>
+            <h4>Systèmes de fichiers, permissions et contrôle des accès</h4>
             <ul>
-              <li>Structure d'un inode et métadonnées de fichier</li>
-              <li>Modèle de permissions rwx (propriétaire, groupe, autres)</li>
-              <li>Gestion des utilisateurs et groupes</li>
-              <li>chmod en notation octale et symbolique</li>
-              <li>umask : définir les permissions par défaut</li>
+              <li>Abstraction du fichier sous Linux</li>
+              <li>Organisation et rôle des systèmes de fichiers</li>
+              <li>Inodes et métadonnées des fichiers</li>
+              <li>Utilisateurs, groupes et propriétaires</li>
+              <li>Modèle de permissions Unix : lecture, écriture et exécution</li>
+              <li>Permissions des fichiers et des répertoires</li>
+              <li>Modification des permissions et des propriétaires : chmod, chown, chgrp</li>
+              <li>Permissions initiales et masque umask</li>
+              <li>Liens physiques et liens symboliques</li>
+              <li>Types de systèmes de fichiers : ext4, tmpfs, procfs, sysfs</li>
+              <li>Montage, démontage et configuration des montages</li>
+              <li>Exploration des pseudo-systèmes de fichiers /proc et /sys</li>
             </ul>
-            <div class="tp-box"><span class="tp-lbl">Activité</span>Diagnostic et correction d'un système avec des droits incorrects : analyse, identification, correction documentée</div>
+            <div class="tp-box"><span class="tp-lbl">Activités</span>Activités guidées d'analyse des permissions, de manipulation des liens, de montage et de démontage des systèmes de fichiers et d'exploration des interfaces du noyau.</div>
           </div>
           <div class="sb s2">
-            <div class="s-lbl">Séance 2</div>
-            <h4>Liens, montage &amp; types de FS</h4>
+            <div class="s-lbl">Séance 2 · 2 h</div>
+            <h4>Investigation et sécurisation des accès aux fichiers</h4>
             <ul>
-              <li>Liens symboliques vs liens physiques</li>
-              <li>Types de systèmes de fichiers : ext4, tmpfs, procfs</li>
-              <li>Montage et démontage : mount, umount, fstab</li>
-              <li>Exploration de /proc et /sys comme pseudo-FS</li>
+              <li>Analyse d'une arborescence et de ses conditions d'accès</li>
+              <li>Diagnostic des problèmes de permissions</li>
+              <li>Vérification et correction des droits d'accès</li>
+              <li>Analyse des inodes et des liens</li>
+              <li>Identification des systèmes de fichiers et vérification des montages</li>
+              <li>Observation des ressources ouvertes par un processus</li>
+              <li>Interprétation des observations et justification du diagnostic</li>
             </ul>
-            <div class="tp-box"><span class="tp-lbl">TP</span>Création d'une arborescence sécurisée multi-utilisateurs, gestion des droits partagés, montage d'un FS virtuel</div>
+            <div class="tp-box"><span class="tp-lbl">TP · 1 h 30</span>Enquête sur un espace de publication Linux : identifier les causes des dysfonctionnements d'accès aux fichiers, proposer des corrections adaptées et établir un diagnostic argumenté.</div>
+            <div class="tp-box"><span class="tp-lbl">Évaluation · 30 min</span>Tests et validation des acquis.</div>
           </div>
         </div>
       </div>
