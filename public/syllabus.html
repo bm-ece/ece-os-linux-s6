@@ -1028,8 +1028,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
           <div class="sys-content">
             <div class="stack-vertical">
               <span>APP</span>
-              <span>↓</span>
-              <span>POSIX</span>
+              <span title="Interfaces standardisées par POSIX">↓ API POSIX</span>
+              <span>BIBLIOTHÈQUES</span>
               <span>↓</span>
               <span>NOYAU</span>
               <span>↓</span>
@@ -1037,7 +1037,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
             </div>
             <div class="sys-text">
               <p>
-                Un système Linux peut être compris comme une architecture en couches : les applications interagissent avec le système via des interfaces standardisées (POSIX), implémentées par le noyau, qui assure l'accès et la gestion des ressources matérielles (CPU, mémoire, périphériques).
+                Un système Linux peut être compris comme une architecture en couches : les applications utilisent des interfaces de programmation standardisées par POSIX, fournies notamment par les bibliothèques système. Ces bibliothèques s'appuient, lorsque nécessaire, sur les appels système du noyau, qui assure l'accès et la gestion des ressources matérielles (CPU, mémoire, périphériques). POSIX constitue ainsi une norme d'interface et non une couche logicielle d'exécution.
               </p>
               <p>
                 Cette vision permet de comprendre que toute commande, tout programme ou toute interaction utilisateur passe par une médiation du noyau.
@@ -1073,7 +1073,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
               <li>Rôle d'un système d'exploitation</li>
               <li>Architecture Linux : kernel, bibliothèques, shell</li>
               <li>Kernel space vs user space</li>
-              <li>Interface POSIX : abstraction entre applications et noyau</li>
+              <li>Norme POSIX : standardisation des interfaces entre applications et système d'exploitation</li>
               <li>Hiérarchie FHS : /etc, /proc, /dev, /home, /var</li>
               <li>Introduction au terminal et au shell</li>
               <li>Notion de permissions (lecture, écriture, exécution) dans un système multi-utilisateur<span class="tag-ref">Approfondi en P5</span></li>
