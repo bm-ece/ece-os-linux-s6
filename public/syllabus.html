@@ -1404,27 +1404,41 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
         </div>
         <div class="seance-grid">
           <div class="sb">
-            <div class="s-lbl">Séance 1</div>
-            <h4>Mémoire virtuelle &amp; noyau</h4>
+            <div class="s-lbl">Séance 1 · 2 h</div>
+            <h4>Gestion de la mémoire et observation des ressources</h4>
             <ul>
-              <li>Mémoire virtuelle : adressage, espaces d'adressage</li>
-              <li>Pagination (paging) et table des pages</li>
-              <li>Swap : rôle, configuration, surveillance</li>
-              <li>Cache disque : page cache, buffers</li>
-              <li>Rappel des appels système (syscalls) et leur rôle dans la gestion mémoire</li>
+              <li>Organisation et rôle de la mémoire sous Linux</li>
+              <li>Mémoire virtuelle, espaces d'adressage et isolation des processus</li>
+              <li>Pagination, tables de pages et traduction d'adresses</li>
+              <li>Défauts de page et pagination à la demande</li>
+              <li>Gestion de la mémoire par le noyau et appels système</li>
+              <li>Rôle et fonctionnement du swap</li>
+              <li>Cache mémoire : page cache et buffers</li>
+              <li>Distinction entre mémoire utilisée, libre et disponible</li>
+              <li>Mémoire virtuelle et mémoire résidente des processus</li>
+              <li>Observation des ressources via /proc et /sys</li>
+              <li>Outils d'observation système : free, vmstat, uptime</li>
+              <li>Charge moyenne et interprétation temporelle des mesures</li>
+              <li>Consultation et configuration des paramètres du noyau avec sysctl</li>
+              <li>Démarche de diagnostic des performances système</li>
             </ul>
-            <div class="tp-box"><span class="tp-lbl">Activité</span>Lecture et interprétation de /proc/meminfo, /proc/cpuinfo et /proc/[pid]/maps d'un processus en cours</div>
+            <div class="tp-box"><span class="tp-lbl">Activités</span>Activités guidées d'observation de la mémoire, d'analyse des ressources système, de consultation des paramètres du noyau et d'interprétation des indicateurs de performance.</div>
           </div>
           <div class="sb s2">
-            <div class="s-lbl">Séance 2</div>
-            <h4>Observation &amp; diagnostic système</h4>
+            <div class="s-lbl">Séance 2 · 2 h</div>
+            <h4>Investigation et diagnostic des performances système</h4>
             <ul>
-              <li>free, vmstat : lecture et interprétation</li>
-              <li>uptime et load average : signification pratique</li>
-              <li>Observation de /sys : interface noyau</li>
-              <li>Scénario complet de diagnostic mémoire</li>
+              <li>Établissement d'une situation de référence</li>
+              <li>Collecte reproductible des indicateurs système</li>
+              <li>Analyse de l'occupation et de la pression mémoire</li>
+              <li>Analyse de la charge du processeur</li>
+              <li>Analyse de l'activité des entrées-sorties</li>
+              <li>Identification des processus responsables des dégradations</li>
+              <li>Confrontation des mesures et vérification des hypothèses</li>
+              <li>Construction et justification d'un diagnostic système</li>
             </ul>
-            <div class="tp-box"><span class="tp-lbl">TP</span>Diagnostic d'un système dégradé : identifier la source de surcharge (mémoire, CPU, I/O) à partir des outils d'observation</div>
+            <div class="tp-box"><span class="tp-lbl">TP · 1 h 30</span>Incident de performance : diagnostiquer un système Linux dégradé, identifier les ressources responsables de la dégradation et établir un diagnostic argumenté à partir de mesures vérifiables.</div>
+            <div class="tp-box"><span class="tp-lbl">Évaluation · 30 min</span>Tests et validation des acquis.</div>
           </div>
         </div>
       </div>
